@@ -266,6 +266,10 @@ refracts:
     # SREIN-2179
   - language.mozilla.org
 
+  # SREIN-2179: stage runs this file too (see cfg.py DEPLOYED_ENV)
+- pontoon.allizom.org/:
+  - language.allizom.org
+
   # bug 1304806
 - phonebook.mozilla.org/: phonebook.mozilla.com
   status: 302
