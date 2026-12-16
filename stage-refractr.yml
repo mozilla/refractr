@@ -14,6 +14,10 @@ refracts:
 
 - mozilla.com/: refractr1.allizom.org
 
+  # SREIN-2179
+- pontoon.allizom.org/:
+  - language.allizom.org
+
 # this domain doesn't point to refractr atm
 # - mozilla.org/:
 #   - malware-error.allizom.org
